@@ -5,5 +5,26 @@
         "latitude": 36.81897,
         "longitude": 10.16579,
         "population": 693210
+    },
+    {
+        "nom": "Sousse",
+        "pays": "Tunisie",
+        "latitude": 35.82539,
+        "longitude": 10.63699,
+        "population": 221715
+    },
+    {
+        "nom": "Sfax",
+        "pays": "Tunisie",
+        "latitude": 34.74056,
+        "longitude": 10.76028,
+        "population": 280566
+    },
+    {
+        "nom": "Bizerte",
+        "pays": "Tunisie",
+        "latitude": 37.27442,
+        "longitude": 9.87391,
+        "population": 138430
     }
 ]
