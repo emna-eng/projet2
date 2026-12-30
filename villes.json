@@ -26,5 +26,33 @@
         "latitude": 37.27442,
         "longitude": 9.87391,
         "population": 138430
+    },
+    {
+        "nom": "Gabès",
+        "pays": "Tunisie",
+        "latitude": 33.88146,
+        "longitude": 10.0982,
+        "population": 110075
+    },
+    {
+        "nom": "Mahdia",
+        "pays": "Tunisie",
+        "latitude": 35.50472,
+        "longitude": 11.06222,
+        "population": 51803
+    },
+    {
+        "nom": "France",
+        "pays": "France",
+        "latitude": 46.0,
+        "longitude": 2.0,
+        "population": 68720337
+    },
+    {
+        "nom": "Italie",
+        "pays": "Italie",
+        "latitude": 42.83333,
+        "longitude": 12.83333,
+        "population": 58915656
     }
 ]
